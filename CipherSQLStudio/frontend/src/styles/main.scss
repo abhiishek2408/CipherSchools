@@ -1,0 +1,40 @@
+@import 'variables';
+@import 'mixins';
+@import 'assignment';
+@import 'editor';
+@import 'sample-data-viewer';
+@import 'results-panel';
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: #f8f9fa;
+}
+
+.app {
+  max-width: 900px;
+  margin: auto;
+  padding: 1rem;
+}
+
+button {
+  @include touch-friendly;
+  background: $primary;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: .5rem 1rem;
+  margin: .5rem 0;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-right: 4px;
+}
+
+@media (max-width: 640px) {
+  .app {
+    padding: .5rem;
+  }
+  .assignment-list, .assignment-attempt {
+    font-size: 0.95rem;
+  }
+}
